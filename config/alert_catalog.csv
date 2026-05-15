@@ -1,0 +1,26 @@
+feed_name,source_system,alert_type,rule_code,alert_subtype
+alerts_transaction,AML_ENGINE,TRANSACTION,STRUCT-001,Structuring
+alerts_transaction,AML_ENGINE,TRANSACTION,HIGH-VALUE-TXN,High Value Txn
+alerts_transaction,AML_ENGINE,TRANSACTION,VELOCITY-SPIKE,Velocity Spike
+alerts_transaction,AML_ENGINE,TRANSACTION,SANCTIONS-COUNTRY,Sanctioned Country Txn
+alerts_kyc,KYC_SYSTEM,KYC,KYC-EXPIRED,KYC Expired
+alerts_kyc,KYC_SYSTEM,KYC,REVIEW-OVERDUE,Review Overdue
+alerts_kyc,KYC_SYSTEM,KYC,MISSING-DOC,Missing Document
+screening_matches,WORLD_CHECK,SCREENING,OFAC-MATCH,OFAC Match
+screening_matches,WORLD_CHECK,SCREENING,PEP-MATCH,PEP Match
+screening_matches,WORLD_CHECK,SCREENING,ADVERSE-MEDIA,Adverse Media
+alerts_fraud,FRAUD_ENGINE,FRAUD,ACCOUNT-TAKEOVER,Account Takeover
+alerts_fraud,FRAUD_ENGINE,FRAUD,MONEY-MULE,Money Mule
+alerts_fraud,FRAUD_ENGINE,FRAUD,IDENTITY-THEFT,Identity Theft
+alerts_cyber,CYBER_ENGINE,CYBER,COMPROMISED-ACCOUNT,Compromised Account
+alerts_cyber,CYBER_ENGINE,CYBER,MALWARE-DETECTED,Malware Detected
+alerts_cyber,CYBER_ENGINE,CYBER,GEO-MISMATCH,Geo Mismatch
+alerts_login_risk,LOGIN_ENGINE,LOGIN_RISK,IMPOSSIBLE-TRAVEL,Impossible Travel
+alerts_login_risk,LOGIN_ENGINE,LOGIN_RISK,NEW-COUNTRY-LOGIN,New Country Login
+alerts_login_risk,LOGIN_ENGINE,LOGIN_RISK,FAILED-LOGIN-SPIKE,Failed Login Spike
+alerts_tax_compliance,TAX_SYSTEM,TAX_COMPLIANCE,FATCA-MISSING,FATCA Missing
+alerts_tax_compliance,TAX_SYSTEM,TAX_COMPLIANCE,CRS-MISMATCH,CRS Mismatch
+alerts_tax_compliance,TAX_SYSTEM,TAX_COMPLIANCE,TIN-MISSING,TIN Missing
+alerts_relationship,NETWORK_ENGINE,RELATIONSHIP,ASSOCIATED-PEP,Associated PEP
+alerts_relationship,NETWORK_ENGINE,RELATIONSHIP,SHARED-ADDRESS,Shared Address
+alerts_relationship,NETWORK_ENGINE,RELATIONSHIP,LINKED-ENTITY,Linked Entity

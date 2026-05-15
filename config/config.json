@@ -1,0 +1,88 @@
+{
+  "eod": "18-06-2026:23:00:01",
+  "config_dir": "config",
+  "seed": 42,
+  "feeds": [
+    {
+      "name": "alerts_transaction",
+      "no_of_records": 1000,
+      "output_folder": "./transaction",
+      "alert_type_distribution": {
+        "STRUCT-001": 200,
+        "HIGH-VALUE-TXN": 500,
+        "VELOCITY-SPIKE": 100,
+        "SANCTIONS-COUNTRY": 200
+      }
+    },
+    {
+      "name": "alerts_kyc",
+      "no_of_records": 1000,
+      "output_folder": "./kyc",
+      "alert_type_distribution": {
+        "KYC-EXPIRED": 400,
+        "REVIEW-OVERDUE": 350,
+        "MISSING-DOC": 250
+      }
+    },
+    {
+      "name": "screening_matches",
+      "no_of_records": 500,
+      "output_folder": "./screening_matches",
+      "alert_type_distribution": {
+        "OFAC-MATCH": 250,
+        "PEP-MATCH": 150,
+        "ADVERSE-MEDIA": 100
+      }
+    },
+    {
+      "name": "alerts_fraud",
+      "no_of_records": 750,
+      "output_folder": "./fraud",
+      "alert_type_distribution": {
+        "ACCOUNT-TAKEOVER": 300,
+        "MONEY-MULE": 250,
+        "IDENTITY-THEFT": 200
+      }
+    },
+    {
+      "name": "alerts_cyber",
+      "output_folder": "./cyber",
+      "no_of_records": 300,
+      "alert_type_distribution": {
+        "COMPROMISED-ACCOUNT": 120,
+        "MALWARE-DETECTED": 100,
+        "GEO-MISMATCH": 80
+      }
+    },
+    {
+      "name": "alerts_login_risk",
+      "output_folder": "./login_risk",
+      "no_of_records": 600,
+      "alert_type_distribution": {
+        "IMPOSSIBLE-TRAVEL": 250,
+        "NEW-COUNTRY-LOGIN": 200,
+        "FAILED-LOGIN-SPIKE": 150
+      }
+    },
+    {
+      "name": "alerts_tax_compliance",
+      "output_folder": "./tax_compliance",
+      "no_of_records": 400,
+      "alert_type_distribution": {
+        "FATCA-MISSING": 180,
+        "CRS-MISMATCH": 150,
+        "TIN-MISSING": 70
+      }
+    },
+    {
+      "name": "alerts_relationship",
+      "output_folder": "./relationship",
+      "no_of_records": 350,
+      "alert_type_distribution": {
+        "ASSOCIATED-PEP": 150,
+        "SHARED-ADDRESS": 120,
+        "LINKED-ENTITY": 80
+      }
+    }
+  ]
+}
